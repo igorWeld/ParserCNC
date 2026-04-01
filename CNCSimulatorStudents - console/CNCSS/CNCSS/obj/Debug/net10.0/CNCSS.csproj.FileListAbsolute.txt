@@ -1,0 +1,39 @@
+D:\Programming\CNCSimulatorStudents\CNCSS\CNCSS\bin\Debug\net10.0\CNCSS.exe
+D:\Programming\CNCSimulatorStudents\CNCSS\CNCSS\bin\Debug\net10.0\CNCSS.deps.json
+D:\Programming\CNCSimulatorStudents\CNCSS\CNCSS\bin\Debug\net10.0\CNCSS.runtimeconfig.json
+D:\Programming\CNCSimulatorStudents\CNCSS\CNCSS\bin\Debug\net10.0\CNCSS.dll
+D:\Programming\CNCSimulatorStudents\CNCSS\CNCSS\bin\Debug\net10.0\CNCSS.pdb
+D:\Programming\CNCSimulatorStudents\CNCSS\CNCSS\obj\Debug\net10.0\CNCSS.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\CNCSimulatorStudents\CNCSS\CNCSS\obj\Debug\net10.0\CNCSS.AssemblyInfoInputs.cache
+D:\Programming\CNCSimulatorStudents\CNCSS\CNCSS\obj\Debug\net10.0\CNCSS.AssemblyInfo.cs
+D:\Programming\CNCSimulatorStudents\CNCSS\CNCSS\obj\Debug\net10.0\CNCSS.csproj.CoreCompileInputs.cache
+D:\Programming\CNCSimulatorStudents\CNCSS\CNCSS\obj\Debug\net10.0\CNCSS.dll
+D:\Programming\CNCSimulatorStudents\CNCSS\CNCSS\obj\Debug\net10.0\refint\CNCSS.dll
+D:\Programming\CNCSimulatorStudents\CNCSS\CNCSS\obj\Debug\net10.0\CNCSS.pdb
+D:\Programming\CNCSimulatorStudents\CNCSS\CNCSS\obj\Debug\net10.0\CNCSS.genruntimeconfig.cache
+D:\Programming\CNCSimulatorStudents\CNCSS\CNCSS\obj\Debug\net10.0\ref\CNCSS.dll
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\bin\Debug\net10.0\CNCSS.exe
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\bin\Debug\net10.0\CNCSS.deps.json
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\bin\Debug\net10.0\CNCSS.runtimeconfig.json
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\bin\Debug\net10.0\CNCSS.dll
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\bin\Debug\net10.0\CNCSS.pdb
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\bin\Debug\net10.0\CommunityToolkit.Common.dll
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\bin\Debug\net10.0\CommunityToolkit.Diagnostics.dll
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\bin\Debug\net10.0\CommunityToolkit.Mvvm.dll
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\bin\Debug\net10.0\HelixToolkit.dll
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\bin\Debug\net10.0\HelixToolkit.Geometry.dll
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\bin\Debug\net10.0\HelixToolkit.Maths.dll
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\bin\Debug\net10.0\HelixToolkit.Wpf.dll
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\obj\Debug\net10.0\CNCSS.csproj.AssemblyReference.cache
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\obj\Debug\net10.0\CNCSS.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\obj\Debug\net10.0\CNCSS.AssemblyInfoInputs.cache
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\obj\Debug\net10.0\CNCSS.AssemblyInfo.cs
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\obj\Debug\net10.0\CNCSS.csproj.CoreCompileInputs.cache
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\obj\Debug\net10.0\CNCSS.csproj.Up2Date
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\obj\Debug\net10.0\CNCSS.dll
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\obj\Debug\net10.0\refint\CNCSS.dll
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\obj\Debug\net10.0\CNCSS.pdb
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\obj\Debug\net10.0\CNCSS.genruntimeconfig.cache
+D:\Programming\CNCSimulatorStudents - console\CNCSS\CNCSS\obj\Debug\net10.0\ref\CNCSS.dll

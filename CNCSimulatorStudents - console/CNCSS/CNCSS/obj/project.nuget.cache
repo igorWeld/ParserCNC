@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "dgSpecHash": "+4+BqsyU1qQ=",
+  "success": true,
+  "projectFilePath": "D:\\Programming\\CNCSimulatorStudents - console\\CNCSS\\CNCSS\\CNCSS.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\User\\.nuget\\packages\\communitytoolkit.common\\8.3.2\\communitytoolkit.common.8.3.2.nupkg.sha512",
+    "C:\\Users\\User\\.nuget\\packages\\communitytoolkit.diagnostics\\8.3.2\\communitytoolkit.diagnostics.8.3.2.nupkg.sha512",
+    "C:\\Users\\User\\.nuget\\packages\\communitytoolkit.mvvm\\8.3.2\\communitytoolkit.mvvm.8.3.2.nupkg.sha512",
+    "C:\\Users\\User\\.nuget\\packages\\helixtoolkit\\3.1.2\\helixtoolkit.3.1.2.nupkg.sha512",
+    "C:\\Users\\User\\.nuget\\packages\\helixtoolkit.geometry\\3.1.2\\helixtoolkit.geometry.3.1.2.nupkg.sha512",
+    "C:\\Users\\User\\.nuget\\packages\\helixtoolkit.maths\\3.1.2\\helixtoolkit.maths.3.1.2.nupkg.sha512",
+    "C:\\Users\\User\\.nuget\\packages\\helixtoolkit.wpf\\3.1.2\\helixtoolkit.wpf.3.1.2.nupkg.sha512",
+    "C:\\Users\\User\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\User\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.2\\microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Пакет \"HelixToolkit.Wpf 3.1.2\" был восстановлен с помощью \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\", а не целевой платформы проекта \"net10.0\". Этот пакет может быть не полностью совместим с вашим проектом.",
+      "projectPath": "D:\\Programming\\CNCSimulatorStudents - console\\CNCSS\\CNCSS\\CNCSS.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Programming\\CNCSimulatorStudents - console\\CNCSS\\CNCSS\\CNCSS.csproj",
+      "libraryId": "HelixToolkit.Wpf",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
